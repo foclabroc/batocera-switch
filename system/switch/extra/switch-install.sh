@@ -28,7 +28,7 @@ case $version in
         sleep 3
         curl -fsSL --retry 3 --retry-delay 2 --retry-connrefused https://raw.githubusercontent.com/foclabroc/batocera-switch/refs/heads/main/system/switch/extra/batocera-switch-installer.sh | bash
         ;;
-    42|43|44)
+    42|43|44|45|46)
         echo "[Foclabroc Switch Installer] Start script for Batocera 42+..."
         echo "[Foclabroc Switch Installer] Déclenchement du script pour Batocera 42+..."
         sleep 3
